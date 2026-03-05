@@ -1,0 +1,15 @@
+@use "../../styles/global.scss" as *;
+
+.postContianer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 3rem 2.5rem;
+
+  @include respond(laptop) {
+    padding: 0 1.25rem;
+  }
+
+  @include respond(tab) {
+    gap: 2rem 1.25rem;
+  }
+}

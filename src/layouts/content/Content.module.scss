@@ -1,0 +1,17 @@
+@use "../../styles/global.scss" as *;
+
+.content {
+  max-width: var(--width-large);
+  margin: 0 auto;
+  padding: 3rem 0 5rem;
+
+  @include respond(phone) {
+    padding: 0 0 4rem;
+  }
+}
+.loading {
+  padding: 1rem;
+  font-size: 1.5rem;
+  font-weight: var(--font-bold);
+  color: var(--color-black);
+}

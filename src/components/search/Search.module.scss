@@ -1,0 +1,53 @@
+@use "../../styles/global.scss" as *;
+
+.search {
+  position: absolute;
+  right: 0;
+  width: 40%;
+  align-items: center;
+  justify-content: end;
+
+  @include respond(tab) {
+    width: 55%;
+  }
+
+  @include respond(phone) {
+    width: 90%;
+  }
+
+  &__button {
+    width: 1.125rem;
+    height: 1.125rem;
+    background-image: url("../../assets/images/B.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    backface-visibility: hidden;
+    cursor: pointer;
+
+    &:active {
+      transform: translateY(2px);
+    }
+  }
+  &__text {
+    width: 90%;
+    background-color: #ffffff;
+    opacity: 0;
+    visibility: hidden;
+    border: none;
+    border-bottom: 1px solid #969696;
+    outline: none;
+    color: #969696;
+    padding: 0.3rem 1rem;
+    box-sizing: border-box;
+    transition: all 0.2s;
+
+    &--active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    @include respond(phone) {
+      width: 100%;
+    }
+  }
+}
